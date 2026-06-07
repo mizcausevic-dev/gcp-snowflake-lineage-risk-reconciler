@@ -1,0 +1,10 @@
+{
+  "name": "gcp-snowflake-lineage-risk-reconciler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lineage risk reconciler for GCP data products, Snowflake shares, and board-safe data provenance.",
+  "scripts": {
+    "test": "node scripts/validate.js"
+  },
+  "license": "AGPL-3.0-only"
+}
